@@ -1,0 +1,1 @@
+# RAG pour le projet ia4industry

@@ -1,0 +1,11 @@
+langchain
+langchain-mistralai
+langchain-community
+langchain-text-splitters
+streamlit
+pypdf
+python-dotenv
+pandas
+langchain-qdrant
+qdrant-client==1.8.0
+mistralai==0.1.8
